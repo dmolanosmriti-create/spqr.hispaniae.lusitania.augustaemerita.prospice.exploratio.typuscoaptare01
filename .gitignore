@@ -1,0 +1,6 @@
+# Maven/Tycho build outputs
+**/target/
+**/bin/
+
+# Eclipse workspace metadata
+.metadata/
