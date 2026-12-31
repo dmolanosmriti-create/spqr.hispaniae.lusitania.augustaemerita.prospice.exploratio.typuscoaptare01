@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Core
+Bundle-SymbolicName: spqr.hispaniae.lusitania.augustaemerita.prospice.exploratio.typuscoaptare01.core;singleton:=true
+Bundle-Version: 0.0.1.qualifier
+Bundle-Activator: spqr.hispaniae.lusitania.augustaemerita.prospice.exploratio.typuscoaptare01.core.Activator
+Bundle-Vendor: Prospice
+Require-Bundle: org.eclipse.ui,
+ org.eclipse.core.runtime
+Bundle-RequiredExecutionEnvironment: JavaSE-25
+Automatic-Module-Name: spqr.hispaniae.lusitania.augustaemerita.prospice.exploratio.typuscoaptare01.core
+Bundle-ActivationPolicy: lazy
